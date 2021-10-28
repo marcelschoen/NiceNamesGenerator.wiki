@@ -46,10 +46,20 @@ The plugin will try to generate unique names, although not with a 100% percent c
 
 It is possible to adjust / extend the configuration of available syllables. Check the separate topic for more information.
 
+## Usage Example
+
+The plugin could be used, for example, to create random unique names for "Citizen" NPCs, with 3 to 4 elven-sounding syllables:
+
+```
+/npc create %nicenames_uname-elven:3-4%
+```
+
+Or for getting unique (important) random names for "WorldGuard" regions, 5 syllables long:
+
+```
+/rg define %nicenames_uname-all:5%
+```
+
 ## API
 
-This plugin can also be used by other plugins directly, by invoking its name generator method like this:
-
-```
-
-```
+This plugin can also be used by other plugins directly, by invoking one of two methods - see topic XXX for details.
