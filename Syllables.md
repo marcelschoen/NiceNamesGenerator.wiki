@@ -14,7 +14,7 @@ In order to configure / create a custom set of syllables, a text file must be cr
 
 1. all syllables are separated by line break.
 1. Syllable should not contain or start with whitespace, as this character is ignored and only first part of the syllable is read.
-1. + and - characters are used to set rules, and using them in other way, may result in unpredictable results.
+1. "+" and "-" characters are used to set rules, and using them in other way, may result in unpredictable results.
 1. Empty lines are ignored.
 
 *SYLLABLE CLASSIFICATION*
