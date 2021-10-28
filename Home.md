@@ -2,7 +2,7 @@
 
 This plugin allows to generate random names, built from a number of syllables. There are text configuration files with sets of syllables which allows to generate names that consist of a specific set of syllables (i.e. making them sound elvish, or roman or whatever) or from all of them.
 
-The plugin hooks into **Placeholder API (PAPI)**, so a random name can be generated and retrieved through a simple placeholder.
+The plugin hooks into [Placeholder API (PAPI)]'https://www.spigotmc.org/resources/placeholderapi.6245/', so a random name can be generated and retrieved through a simple placeholder.
 
 *Example 1*
 
