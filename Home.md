@@ -2,7 +2,7 @@
 
 This plugin allows to generate random names, built from a number of syllables. There are text configuration files with sets of syllables which allows to generate names that consist of a specific set of syllables (i.e. making them sound elvish, or roman or whatever) or from all of them.
 
-The plugin hooks into Placeholder API (PAPI), so a random name can be generated and retrieved through a simple placeholder.
+The plugin hooks into *Placeholder API (PAPI)*, so a random name can be generated and retrieved through a simple placeholder.
 
 *Example 1*
 
@@ -10,7 +10,29 @@ Get a random name in the console by typing
 
 ```
 /papi parse me %nicenames_name%
-```        
+```
+
+This simple default version will always use the syllables from the "all.txt" configuration file, which is simply the contents of all the other syllable files merged into one (more syllables equals more variation in names). But if a name should use only syllabes from a certain configuration file, the name of that file (without suffix) can be appended to the placeholder with a "-", like this:
+
+```
+/papi parse me %nicenames_name-elven%
+/papi parse me %nicenames_name-roman%
+```
+
+Furthermore, the number of syllables can optionally be specified too - otherwise, it defaults to 2. In order to specify the number, add a colon (":") followed by a number:
+
+```
+/papi parse me %nicenames_name-elven:4%
+```
+
+In order to specify a random number of syllables within a certain range use two numbers, separated by dash ("-"):
+
+
+```
+/papi parse me %nicenames_name-elven:3-5%
+```
+
+This would generate a random name with syllables from the "elven.txt" file, and with either 3, 4 or 5 syllables.
 
 ## Unique Names
 
@@ -19,3 +41,15 @@ For some use cases, it may be important for the names to be unique. In order to 
 `%nicenames_uname%`        
 
 The plugin will try to generate unique names, although not with a 100% percent certainty. It will persist every generated unique name in the filesystem under "/plugins/NiceNamesGenerator/existing", as an empty text file. Every time it generates a new unique name, it will check if a file already exists for that name, and if so, it will make up to 100 more attempts at creating a name, increasing the number of syllables by 1 after the 25., the 50. and the 75. time.
+
+## Syllables
+
+It is possible to adjust / extend the configuration of available syllables. Check the separate topic for more information.
+
+## API
+
+This plugin can also be used by other plugins directly, by invoking its name generator method like this:
+
+```
+
+```
