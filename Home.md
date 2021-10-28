@@ -44,7 +44,7 @@ The plugin will try to generate unique names, although not with a 100% percent c
 
 ## Syllables
 
-It is possible to adjust / extend the configuration of available syllables. Check the separate topic for more information.
+It is possible to adjust / extend the configuration of available syllables. Check the separate topic #Syllables for more information.
 
 ## Usage Example
 
