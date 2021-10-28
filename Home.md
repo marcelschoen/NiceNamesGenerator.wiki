@@ -64,10 +64,10 @@ Or for getting unique (important) random names for "WorldGuard" regions, 5 sylla
 
 List of valid example placeholders:
 
-* `%nicenames_name` - Generates a random name from the "all" configuration file, with 2 syllables.
-* `%nicenames_name-elven` - Generates a random name from the "elven" configuration file, with 2 syllables.
-* `%nicenames_name-roman:4` - Generates a random name from the "roman" configuration file, with 4 syllables.
-* `%nicenames_name-all:2-5` - Generates a random name from the "all" configuration file, with 2, 3, 4 or 5 syllables.
+* `%nicenames_name%` - Generates a random name from the "all" configuration file, with 2 syllables.
+* `%nicenames_name-elven%` - Generates a random name from the "elven" configuration file, with 2 syllables.
+* `%nicenames_name-roman:4%` - Generates a random name from the "roman" configuration file, with 4 syllables.
+* `%nicenames_name-all:2-5%` - Generates a random name from the "all" configuration file, with 2, 3, 4 or 5 syllables.
 
 ## API
 
