@@ -60,6 +60,15 @@ Or for getting unique (important) random names for "WorldGuard" regions, 5 sylla
 /rg define %nicenames_uname-all:5%
 ```
 
+## Placeholders
+
+List of valid example placeholders:
+
+* `%nicenames_name` - Generates a random name from the "all" configuration file, with 2 syllables.
+* `%nicenames_name-elven` - Generates a random name from the "elven" configuration file, with 2 syllables.
+* `%nicenames_name-roman:4` - Generates a random name from the "roman" configuration file, with 4 syllables.
+* `%nicenames_name-all:2-5` - Generates a random name from the "all" configuration file, with 2, 3, 4 or 5 syllables.
+
 ## API
 
 This plugin can also be used by other plugins directly, by invoking one of two methods - see topic XXX for details.
