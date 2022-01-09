@@ -42,6 +42,17 @@ For some use cases, it may be important for the names to be unique. In order to 
 
 The plugin will try to generate unique names, although not with a 100% percent certainty. It will persist every generated unique name in the filesystem under "/plugins/NiceNamesGenerator/existing", as an empty text file. Every time it generates a new unique name, it will check if a file already exists for that name, and if so, it will make up to 100 more attempts at creating a name, increasing the number of syllables by 1 after the 25., the 50. and the 75. time.
 
+## Re-Use Last Generated Name
+
+Sometimes you will want to generate a name with one command, and then re-use that value in multiple follow-up commands. To do this, use one of these placeholders first to generate the new name:
+
+* `%nicenames_name%` or `%nicenames_uname%`
+
+In the follow-up commands, in to get the same value again, use either one of these values:
+
+* `%nicenames_uname%` - returns the last generated name 1:1 (with capital first letter)
+* `%nicenames_unameLowercased%` - returns the last generated name all lowercased (e.g. to be used as ID for a WorldGuard region)
+
 ## Syllables
 
 It is possible to adjust / extend the configuration of available syllables. Check the separate topic [Syllables](Syllables) for more information.
