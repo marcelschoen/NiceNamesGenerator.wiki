@@ -50,8 +50,10 @@ Sometimes you will want to generate a name with one command, and then re-use tha
 
 In the follow-up commands, in to get the same value again, use either one of these values:
 
-* `%nicenames_uname%` - returns the last generated name 1:1 (with capital first letter)
-* `%nicenames_unameLowercased%` - returns the last generated name all lowercased (e.g. to be used as ID for a WorldGuard region)
+* `%nicenames_lastname%` - returns the last generated name 1:1 (with capital first letter)
+* `%nicenames_lname%` - returns the last generated name 1:1 (with capital first letter)
+* `%nicenames_lastnameLow%` - returns the last generated name all lowercased (e.g. to be used as ID for a WorldGuard region)
+* `%nicenames_lnameLow%` - returns the last generated name all lowercased (e.g. to be used as ID for a WorldGuard region)
 
 ## Syllables
 
